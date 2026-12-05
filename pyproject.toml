@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "underground-3dgs-inspection"
+version = "1.0.0"
+description = "BIM-free monocular RGB perception-to-planning autonomous inspection framework (3DGS, GS-PTv3, Conditional LDM, HARP) for underground infrastructures."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Xu Miao" },
+    { name = "Zejian Liu" },
+    { name = "Yun Zhao" },
+    { name = "Yuxi Zhao", email = "yxzhao@zju.edu.cn" },
+]
+keywords = [
+    "autonomous-inspection",
+    "underground-infrastructure",
+    "3d-gaussian-splatting",
+    "point-cloud-segmentation",
+    "latent-diffusion-model",
+    "coverage-path-planning",
+]
+dependencies = [
+    "torch>=2.1.0",
+    "numpy>=1.24.0",
+    "scipy>=1.11.0",
+    "pyyaml>=6.0",
+    "matplotlib>=3.7.0",
+    "pillow>=10.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

@@ -1,0 +1,162 @@
+{
+  "benchmark": "Hangzhou Underground Parking Garage Multimodal Benchmark (Spaces 1-4)",
+  "mode": "clean",
+  "release_owner": "Miaoyuquan",
+  "release_repo": "underground-3dgs-inspection",
+  "release_tag": "v1.0.0",
+  "github_asset_limit_bytes": 2147483648,
+  "assets": [
+    {
+      "asset_name": "hangzhou_garage_01_3dgs_gaussians_data0113.zip",
+      "category": "3dgs_gaussians",
+      "space": "Spaces 1-4 (Area_1..Area_8)",
+      "source_desc": "01_高斯点云与标注/data0113/**",
+      "file_count": 57,
+      "raw_bytes": 140195463,
+      "est_compressed_bytes": 115027924,
+      "excluded_count": 0,
+      "excluded_bytes": 0,
+      "excluded_reasons": {},
+      "notes": "Verified 6-class 3DGS NPYs across 8 Areas + README_3DGS_LOGIT_OPACITY_NOTE.md",
+      "actual_bytes": 114635367,
+      "sha256": "b608b800d0903a6945fa69e4524d2747a32131f4e007101ee21b02f07d461db7"
+    },
+    {
+      "asset_name": "hangzhou_garage_02_tls_raw_space1.zip",
+      "category": "tls_raw",
+      "space": "Space 1",
+      "source_desc": "02_激光原始点云与标注/space1/**",
+      "file_count": 127,
+      "raw_bytes": 554959886,
+      "est_compressed_bytes": 176255337,
+      "excluded_count": 0,
+      "excluded_bytes": 0,
+      "excluded_reasons": {},
+      "notes": "Raw FARO TLS point clouds and original Annotations TXT for Space 1",
+      "actual_bytes": 161675216,
+      "sha256": "76b388d0136785e0a33f013bfa7cb849093eeefccf3cc9e864be101e43ab58e5"
+    },
+    {
+      "asset_name": "hangzhou_garage_02_tls_raw_space2.zip",
+      "category": "tls_raw",
+      "space": "Space 2",
+      "source_desc": "02_激光原始点云与标注/space2/**",
+      "file_count": 157,
+      "raw_bytes": 101599119,
+      "est_compressed_bytes": 37194529,
+      "excluded_count": 0,
+      "excluded_bytes": 0,
+      "excluded_reasons": {},
+      "notes": "Raw FARO TLS point clouds and original Annotations TXT for Space 2",
+      "actual_bytes": 34401145,
+      "sha256": "74a8a29d841415af79c533becfdc525ff65d72f3490f3ab5b2e2a6312febe6f8"
+    },
+    {
+      "asset_name": "hangzhou_garage_02_tls_raw_space3.zip",
+      "category": "tls_raw",
+      "space": "Space 3",
+      "source_desc": "02_激光原始点云与标注/space3/**",
+      "file_count": 136,
+      "raw_bytes": 92530982,
+      "est_compressed_bytes": 34292454,
+      "excluded_count": 0,
+      "excluded_bytes": 0,
+      "excluded_reasons": {},
+      "notes": "Raw FARO TLS point clouds and original Annotations TXT for Space 3",
+      "actual_bytes": 31808601,
+      "sha256": "c79947eb3cae0fa77989c3ed4de3a568f64ccd54539a655a79573a14e530e18c"
+    },
+    {
+      "asset_name": "hangzhou_garage_02_tls_raw_space4.zip",
+      "category": "tls_raw",
+      "space": "Space 4",
+      "source_desc": "02_激光原始点云与标注/space4/**",
+      "file_count": 129,
+      "raw_bytes": 421110366,
+      "est_compressed_bytes": 149057514,
+      "excluded_count": 0,
+      "excluded_bytes": 0,
+      "excluded_reasons": {},
+      "notes": "Raw FARO TLS point clouds and original Annotations TXT for Space 4",
+      "actual_bytes": 137202752,
+      "sha256": "c4e95199f9cc84fdddde832b3ca6f42ffd4a9e43c69a9c3c73c0dc751efefb3c"
+    },
+    {
+      "asset_name": "hangzhou_garage_03_tls_reviewed_space1_8class.zip",
+      "category": "tls_reviewed_8class_clean",
+      "space": "Space 1",
+      "source_desc": "03_激光全域复核标注/SPACE1/Space1_8Class_Delivery (2).zip",
+      "file_count": 33,
+      "raw_bytes": 350050418,
+      "est_compressed_bytes": 216173320,
+      "excluded_count": 508,
+      "excluded_bytes": 260568891,
+      "excluded_reasons": {
+        "hidden_temp_or_os": 5,
+        "internal_zh_doc": 11,
+        "internal_qa_report": 2,
+        "internal_dev_dir": 161,
+        "internal_review_metadata": 329
+      },
+      "notes": "Cleaned 8-class PLY/NPZ/NPY/schema (stripped hidden temp, QA docx/pdf, audit logs)",
+      "actual_bytes": 216179166,
+      "sha256": "fff287d2b51ac46ba3337b926df7f3108e1aa37411a907136d15817a7712bd70"
+    },
+    {
+      "asset_name": "hangzhou_garage_03_tls_reviewed_space2_8class.zip",
+      "category": "tls_reviewed_8class_clean",
+      "space": "Space 2",
+      "source_desc": "03_激光全域复核标注/SPACE2/Space2_Complete_Delivery (1).zip",
+      "file_count": 25,
+      "raw_bytes": 346448910,
+      "est_compressed_bytes": 173018421,
+      "excluded_count": 12,
+      "excluded_bytes": 3707699,
+      "excluded_reasons": {
+        "internal_dev_dir": 11,
+        "internal_qa_report": 1
+      },
+      "notes": "Cleaned 8-class PLY/NPZ/NPY/schema (stripped hidden temp, QA docx/pdf, audit logs)",
+      "actual_bytes": 173023411,
+      "sha256": "24ae4e92fe6eacf4569c6328df5dcbf698d860323fa564a91998843f8d7c0673"
+    },
+    {
+      "asset_name": "hangzhou_garage_03_tls_reviewed_space3_8class.zip",
+      "category": "tls_reviewed_8class_clean",
+      "space": "Space 3",
+      "source_desc": "03_激光全域复核标注/SPACE3/Space3_8class_delivery (1).zip",
+      "file_count": 11,
+      "raw_bytes": 323675986,
+      "est_compressed_bytes": 143793462,
+      "excluded_count": 227,
+      "excluded_bytes": 107824474,
+      "excluded_reasons": {
+        "internal_qa_report": 4,
+        "internal_audit_json": 3,
+        "internal_dev_dir": 220
+      },
+      "notes": "Cleaned 8-class PLY/NPZ/NPY/schema (stripped hidden temp, QA docx/pdf, audit logs)",
+      "actual_bytes": 143795038,
+      "sha256": "c50a3765b631e1f6390f25c266c6437edc424db38ad1b09839efd074ac5fc329"
+    },
+    {
+      "asset_name": "hangzhou_garage_03_tls_reviewed_space4_8class.zip",
+      "category": "tls_reviewed_8class_clean",
+      "space": "Space 4",
+      "source_desc": "03_激光全域复核标注/SPACE4/Space4_final_review_20261020_r004.zip",
+      "file_count": 9,
+      "raw_bytes": 295003340,
+      "est_compressed_bytes": 151407321,
+      "excluded_count": 1353,
+      "excluded_bytes": 353594694,
+      "excluded_reasons": {
+        "internal_zh_doc": 6,
+        "internal_qa_report": 4,
+        "internal_dev_dir": 1343
+      },
+      "notes": "Cleaned 8-class PLY/NPZ/NPY/schema (stripped hidden temp, QA docx/pdf, audit logs)",
+      "actual_bytes": 131775641,
+      "sha256": "6a09bc5d388424d0b683aa5dd579003dfaa9e20ed16baa215ae08c4f5e7bc354"
+    }
+  ]
+}

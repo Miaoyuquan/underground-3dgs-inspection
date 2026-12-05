@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Outputs, checkpoints, and large field captures
+outputs/
+checkpoints/
+logs/
+runs/
+wandb/
+data/Space1/
+data/Space2/
+data/Space3/
+data/Space4/
+data/downloads/
+*.ply
+*.e57
+*.pth
+*.pt
+*.ckpt
+*.mp4
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

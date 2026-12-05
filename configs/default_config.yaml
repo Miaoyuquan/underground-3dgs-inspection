@@ -1,0 +1,90 @@
+# Canonical configuration locking Section 3.5 & Bucket B specifications 1:1
+# Paper: "Monocular vision for autonomous inspection of underground infrastructure:
+#         Coupling 3D Gaussian splatting and latent diffusion" (Automation in Construction)
+
+project:
+  name: "underground-3dgs-inspection"
+  seed: 42
+  device: "auto"
+
+classes:
+  names_3d: ["Background", "Floor", "Vehicle", "Beam", "Column", "Joint"]
+  abbr_3d: ["Bg", "Fl", "Veh", "Bm", "Col", "Jt"]
+  names_2d: ["Background", "Column", "Beam", "Joint"]
+  map_palette_rgb:
+    Background: [0, 0, 0]
+    Column: [0, 0, 255]
+    Beam: [0, 255, 0]
+    Joint: [255, 0, 0]
+
+reconstruction:
+  keyframe_hz: 0.5
+  keyframe_resolution: "2K"
+  keyframe_width: 2048
+  keyframe_height: 1080
+  gs_iterations: 30000
+  gs_lambda_dssim: 0.2
+  c2c_alignment_dof: "Sim3"
+  c2c_direction: "recon_to_tls"
+  engineering_tolerance_m: 0.10
+
+segmentation:
+  num_classes: 6
+  base_input_features: "XYZ+RGB"
+  voxel_size_m: 0.10
+  voxel_aggregation: "representative_highest_opacity"
+  max_crop_points: 25600
+  epochs: 200
+  batch_size: 4
+  optimizer: "AdamW"
+  lr: 0.01
+  weight_decay: 0.05
+  scheduler: "OneCycleLR"
+  warmup_ratio: 0.05
+  gmpe_ridge_eps: 1.0e-4
+  gmpe_embed_dim: 64
+  gmpe_injection: "attention_bias"
+  owcl_log_offset: 1.2
+  owcl_detach_opacity: true
+  split_protocol: "within_space_midline_50_50"
+  serialization_orders: ["z", "z-trans", "hilbert", "hilbert-trans"]
+  patch_size: 64
+  enc_depths: [2, 2, 2, 2]
+  enc_channels: [32, 64, 128, 256]
+  enc_num_heads: [2, 4, 8, 16]
+
+completion:
+  # Architecture presets in src/completion/conditional_ldm.py:
+  #   "paper" -> full Stable-Diffusion-scale 8x VAE (512->64x64x4) + attention U-Net (Section 3.5.3)
+  #   "lite"  -> compact 64x64x4 latent encoder-decoder for rapid unit tests and synthetic demos
+  map_size: 512
+  map_channels: 4
+  z_projection_priority: ["Joint", "Column", "Beam", "Background"]
+  vae_input_codec: "rgb_palette_3ch"
+  vae_latent_downsample: 8
+  vae_latent_channels: 4
+  diffusion_timesteps: 1000
+  ddim_steps: 50
+  ddim_eta: 0.0
+  beta_start: 0.00085
+  beta_end: 0.012
+  beta_schedule: "scaled_linear"
+  optimizer: "Adam"
+  lr: 1.0e-4
+  pix2pix_lambda_l1: 100.0
+  augmentation: "random_crop_flip_rotation_occlusion"
+  split_protocol: "cross_space_12_train_34_test"
+
+planning:
+  map_resolution_m_per_px: 0.05
+  beam_mask_tau: 0.80
+  edge_sample_K: 20
+  stitch_delta_overlap_px: 8.0
+  stitch_delta_y_max_px: 12.0
+  stitch_d_max_px: 80.0
+  raycast_lateral_cap_s_max_px: 18.0
+  raycast_axial_cap_px: 24.0
+  greedy_d_thresh_px: 140.0
+  greedy_fixed_half_width_px: 6.0
+  column_orbit_standoff_px: 4.0
+  coverage_swath_radius_px: 8.0

@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this software or the Hangzhou 4-Site Underground Garage Multimodal Benchmark, please cite the article below."
+title: "Monocular vision for autonomous inspection of underground infrastructure: Coupling 3D Gaussian splatting and latent diffusion"
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/Miaoyuquan/underground-3dgs-inspection"
+url: "https://github.com/Miaoyuquan/underground-3dgs-inspection"
+keywords:
+  - autonomous-inspection
+  - underground-infrastructure
+  - 3d-gaussian-splatting
+  - point-cloud-segmentation
+  - latent-diffusion-model
+  - coverage-path-planning
+authors:
+  - family-names: "Miao"
+    given-names: "Xu"
+    affiliation: "Institute of Structural Engineering, Zhejiang University, Hangzhou 310058, China"
+  - family-names: "Liu"
+    given-names: "Zejian"
+    affiliation: "Institute of Structural Engineering, Zhejiang University, Hangzhou 310058, China"
+  - family-names: "Zhao"
+    given-names: "Yun"
+    affiliation: "School of Civil Engineering, Chongqing University, Chongqing 400045, China; Zhejiang Construction Engineering Quality Inspection Station, Hangzhou 310012, China"
+  - family-names: "Zhao"
+    given-names: "Yuxi"
+    email: "yxzhao@zju.edu.cn"
+    affiliation: "Institute of Structural Engineering, Zhejiang University, Hangzhou 310058, China"
+preferred-citation:
+  type: article
+  title: "Monocular vision for autonomous inspection of underground infrastructure: Coupling 3D Gaussian splatting and latent diffusion"
+  authors:
+    - family-names: "Miao"
+      given-names: "Xu"
+    - family-names: "Liu"
+      given-names: "Zejian"
+    - family-names: "Zhao"
+      given-names: "Yun"
+    - family-names: "Zhao"
+      given-names: "Yuxi"
+  journal: "Automation in Construction"
+  year: 2026
+  publisher:
+    name: "Elsevier"
