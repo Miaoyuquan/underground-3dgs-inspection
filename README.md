@@ -1,17 +1,16 @@
 <div align="center">
 
-# Monocular vision for autonomous inspection of underground infrastructure: Coupling 3D Gaussian splatting and latent diffusion
+# Engineering-Informed Perception and Planning for Underground Infrastructure Inspection
 
-*Automation in Construction* (Elsevier) · Official Open-Source Reference Implementation & Multimodal Benchmark
+Official Open-Source Reference Implementation & Four-Site Underground Parking Garage Benchmark
 
-**Xu Miao<sup>a</sup>, Zejian Liu<sup>a</sup>, Yun Zhao<sup>b,c</sup>, Yuxi Zhao<sup>a,*</sup>**
+**Xu Miao<sup>a</sup>, Zejian Liu<sup>a</sup>, Yun Zhao<sup>b,c</sup>, Tangwei Mi<sup>a,*</sup>, Yuxi Zhao<sup>a,*</sup>**
 
-<sup>a</sup> Institute of Structural Engineering, Zhejiang University, Hangzhou 310058, China  
+<sup>a</sup> Institute of Structural Engineering, Zhejiang University, Hangzhou 310058, Zhejiang, PR China  
 <sup>b</sup> School of Civil Engineering, Chongqing University, Chongqing 400045, China  
 <sup>c</sup> Zhejiang Construction Engineering Quality Inspection Station, Hangzhou 310012, China  
-<sup>*</sup> Corresponding author: `yxzhao@zju.edu.cn`
+<sup>*</sup> Corresponding authors: `tmi@zju.edu.cn` (T.W. Mi), `yxzhao@zju.edu.cn` (Y.X. Zhao)
 
-[![Journal: Automation in Construction](https://img.shields.io/badge/Journal-Automation%20in%20Construction-0B4F6C?style=flat-square)](https://www.sciencedirect.com/journal/automation-in-construction)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch 2.5+](https://img.shields.io/badge/PyTorch-2.5%2B-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![Unit Tests: 18/18 Passing](https://img.shields.io/badge/Unit%20Tests-18%2F18%20Passing-2EA043?style=flat-square&logo=githubactions&logoColor=white)](docs/ci.yml.example)
@@ -180,7 +179,7 @@ Super-additive `2 × 2` factorial synergy: $\Delta_{\mathrm{syn}}(\mathrm{mIoU})
 
 ## Dataset
 
-Curated multimodal captures across four operational Hangzhou underground parking garages (`1,674 m²`, `3.5 m` height, `311M` raw TLS scan points across `12` stations, `RH 75–85`, and `30 min` privacy-anonymized 4K mobile RGB) are distributed as **9 clean archives (`< 217 MB` each; zero Git LFS quota)** on **[GitHub Releases `v1.0.0`](https://github.com/Miaoyuquan/underground-3dgs-inspection/releases/tag/v1.0.0)**.
+Curated 3D captures across four operational Hangzhou underground parking garages (`1,674 m²`, `3.5 m` height, `311M` raw TLS scan points across `12` stations, `RH 75–85%`) are distributed as **9 clean point-cloud and 3DGS archives (`< 217 MB` each; zero Git LFS quota)** on **[GitHub Releases `v1.0.0`](https://github.com/Miaoyuquan/underground-3dgs-inspection/releases/tag/v1.0.0)**. To protect site and individual privacy, raw mobile RGB video frames are not publicly released; only anonymised 3DGS primitive arrays and registered TLS point clouds (containing no legible licence plates or identifiable faces) are included in `v1.0.0`.
 
 ### Three-Layer Point Cloud Release Summary
 
@@ -277,9 +276,8 @@ If this codebase or the Hangzhou 4-Site Underground Parking Garage Benchmark hel
 
 ```bibtex
 @article{miao2026underground,
-  title   = {Monocular vision for autonomous inspection of underground infrastructure: Coupling 3D Gaussian splatting and latent diffusion},
-  author  = {Miao, Xu and Liu, Zejian and Zhao, Yun and Zhao, Yuxi},
-  journal = {Automation in Construction},
+  title   = {Engineering-Informed Perception and Planning for Underground Infrastructure Inspection},
+  author  = {Miao, Xu and Liu, Zejian and Zhao, Yun and Mi, Tangwei and Zhao, Yuxi},
   year    = {2026},
   note    = {Under review}
 }

@@ -2,9 +2,10 @@
 
 This directory documents the dataset schema, release archives, checksums, and split protocols for the four-site underground infrastructure benchmark described in **Section 4** of:
 
-> **Monocular vision for autonomous inspection of underground infrastructure: Coupling 3D Gaussian splatting and latent diffusion**  
-> Xu Miao<sup>a</sup>, Zejian Liu<sup>a</sup>, Yun Zhao<sup>b,c</sup>, Yuxi Zhao<sup>a,*</sup> (*Automation in Construction*, Elsevier)  
-> <sup>a</sup> Institute of Structural Engineering, Zhejiang University · <sup>b</sup> School of Civil Engineering, Chongqing University · <sup>c</sup> Zhejiang Construction Engineering Quality Inspection Station
+> **Engineering-Informed Perception and Planning for Underground Infrastructure Inspection**  
+> Xu Miao<sup>a</sup>, Zejian Liu<sup>a</sup>, Yun Zhao<sup>b,c</sup>, Tangwei Mi<sup>a,*</sup>, Yuxi Zhao<sup>a,*</sup>  
+> <sup>a</sup> Institute of Structural Engineering, Zhejiang University · <sup>b</sup> School of Civil Engineering, Chongqing University · <sup>c</sup> Zhejiang Construction Engineering Quality Inspection Station  
+> <sup>*</sup> Corresponding authors: `tmi@zju.edu.cn` (T.W. Mi), `yxzhao@zju.edu.cn` (Y.X. Zhao)
 
 ---
 
@@ -137,7 +138,7 @@ Each `hangzhou_garage_03_tls_reviewed_space{1..4}_8class.zip` delivers cleaned, 
 
 ## 4. Benchmark Splits (Section 3.5)
 
-- **3D Semantic Segmentation (`GS-PTv3`):** Within-space 50/50 geometric midline split across Spaces 1–4 (`split_within_space_midline`: right 50% training, left 50% validation/test).
+- **3D Semantic Segmentation (`GS-PTv3`):** Within-space 50/50 geometric midline split across Spaces 1–4 (`split_within_space_midline`: right 50% training half-cloud, spatially disjoint left 50% held-out validation half-cloud; spherical crops are sampled strictly within each pre-split half-cloud so crops never cross the midline).
 - **Topology Completion & HARP Planning:** Cross-space unseen-layout split (`Spaces 1–2` training; unseen `Space 3` regular and `Space 4` irregular testing).
 
 ---
@@ -164,4 +165,4 @@ For quick self-contained verification without downloading field data, run `pytho
 ## 6. Licensing & Privacy Statement
 
 - **Dual Licensing:** All source code in this repository is released under the **[MIT License](../LICENSE)**; all dataset archives (`v1.0.0`) are released under **[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)**.
-- **Privacy Anonymization:** Mobile RGB imagery and released artifacts have been anonymized by blurring vehicle license plates and identifiable human faces prior to public distribution.
+- **Privacy & Release Scope:** To protect site and individual privacy, raw mobile RGB video frames are **not** included in the public `v1.0.0` release. Only anonymised six-class 3DGS primitive arrays and registered TLS point clouds (containing no raw imagery, legible licence plates, or identifiable human faces) are distributed in `v1.0.0`.

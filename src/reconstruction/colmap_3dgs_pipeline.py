@@ -1,8 +1,7 @@
 """Stage 1: 4K->2K @ 0.5 Hz Keyframe Sampling, COLMAP SfM & 3DGS Pipeline, and PLY I/O.
 
 Implements Eqs. (1)-(2) and Section 3.2 / 4.2 of:
-"Monocular vision for autonomous inspection of underground infrastructure:
-Coupling 3D Gaussian splatting and latent diffusion" (Automation in Construction).
+"Engineering-Informed Perception and Planning for Underground Infrastructure Inspection".
 """
 
 from __future__ import annotations

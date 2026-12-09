@@ -1,6 +1,5 @@
 # Canonical configuration locking Section 3.5 & Bucket B specifications 1:1
-# Paper: "Monocular vision for autonomous inspection of underground infrastructure:
-#         Coupling 3D Gaussian splatting and latent diffusion" (Automation in Construction)
+# Paper: "Engineering-Informed Perception and Planning for Underground Infrastructure Inspection"
 
 project:
   name: "underground-3dgs-inspection"
