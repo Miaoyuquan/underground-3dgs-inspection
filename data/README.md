@@ -3,9 +3,9 @@
 This directory documents the dataset schema, release archives, checksums, and split protocols for the four-site underground infrastructure benchmark described in **Section 4** of:
 
 > **Engineering-Informed Perception and Planning for Underground Infrastructure Inspection**  
-> Xu Miao<sup>a</sup>, Zejian Liu<sup>a</sup>, Yun Zhao<sup>b,c</sup>, Tangwei Mi<sup>a,*</sup>, Yuxi Zhao<sup>a,*</sup>  
-> <sup>a</sup> Institute of Structural Engineering, Zhejiang University · <sup>b</sup> School of Civil Engineering, Chongqing University · <sup>c</sup> Zhejiang Construction Engineering Quality Inspection Station  
-> <sup>*</sup> Corresponding authors: `tmi@zju.edu.cn` (T.W. Mi), `yxzhao@zju.edu.cn` (Y.X. Zhao)
+> Xu Miao<sup>a</sup>, Zejian Liu<sup>a</sup>, Yun Zhao<sup>b</sup>, Tangwei Mi<sup>a</sup>, Yuxi Zhao<sup>a,*</sup>  
+> <sup>a</sup> Institute of Structural Engineering, Zhejiang University · <sup>b</sup> Zhejiang Construction Engineering Quality Inspection Station  
+> <sup>*</sup> Corresponding author: `yxzhao@zju.edu.cn` (Y.X. Zhao)
 
 ---
 

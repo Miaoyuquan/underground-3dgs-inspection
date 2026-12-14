@@ -4,12 +4,11 @@
 
 Official Open-Source Reference Implementation & Four-Site Underground Parking Garage Benchmark
 
-**Xu Miao<sup>a</sup>, Zejian Liu<sup>a</sup>, Yun Zhao<sup>b,c</sup>, Tangwei Mi<sup>a,*</sup>, Yuxi Zhao<sup>a,*</sup>**
+**Xu Miao<sup>a</sup>, Zejian Liu<sup>a</sup>, Yun Zhao<sup>b</sup>, Tangwei Mi<sup>a</sup>, Yuxi Zhao<sup>a,*</sup>**
 
 <sup>a</sup> Institute of Structural Engineering, Zhejiang University, Hangzhou 310058, Zhejiang, PR China  
-<sup>b</sup> School of Civil Engineering, Chongqing University, Chongqing 400045, China  
-<sup>c</sup> Zhejiang Construction Engineering Quality Inspection Station, Hangzhou 310012, China  
-<sup>*</sup> Corresponding authors: `tmi@zju.edu.cn` (T.W. Mi), `yxzhao@zju.edu.cn` (Y.X. Zhao)
+<sup>b</sup> Zhejiang Construction Engineering Quality Inspection Station, Hangzhou 310012, PR China  
+<sup>*</sup> Corresponding author: `yxzhao@zju.edu.cn` (Y.X. Zhao)
 
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch 2.5+](https://img.shields.io/badge/PyTorch-2.5%2B-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)

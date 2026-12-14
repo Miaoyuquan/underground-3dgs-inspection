@@ -13,7 +13,7 @@ authors = [
     { name = "Xu Miao" },
     { name = "Zejian Liu" },
     { name = "Yun Zhao" },
-    { name = "Tangwei Mi", email = "tmi@zju.edu.cn" },
+    { name = "Tangwei Mi" },
     { name = "Yuxi Zhao", email = "yxzhao@zju.edu.cn" },
 ]
 keywords = [
